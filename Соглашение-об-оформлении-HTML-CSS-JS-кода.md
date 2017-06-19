@@ -16,9 +16,9 @@
 
 > Не рекомендуется:
 
-  `.example {`
-    `background: url(http://www.google.com/images/example);`
-  `}`
+```.example {```
+  ```background: url(http://www.google.com/images/example);```
+```}```
 
 > Рекомендуется:
 
