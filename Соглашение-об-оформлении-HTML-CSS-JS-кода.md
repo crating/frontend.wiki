@@ -8,7 +8,6 @@
 
 > Не рекомендуется:
 
-
   `<script src="http://www.google.com/js/gweb/analytics/autotrack.js"></script>`
 
 > Рекомендуется:
@@ -17,16 +16,15 @@
 
 > Не рекомендуется:
 
-
-  `.example {`
-    `background: url(http://www.google.com/images/example);`
-  `}`
+  `.example {
+    background: url(http://www.google.com/images/example);
+  }`
 
 > Рекомендуется:
 
-  `.example {`
-    `background: url(//www.google.com/images/example);`
-  `}`
+  `.example {
+    background: url(//www.google.com/images/example);
+  }`
 
 ## Общее форматирование
 
@@ -38,16 +36,16 @@
 
 > Рекомендуется:
 
-  `<ul>`
-    `<li>Пять`
-    `<li>Погулять`
-  `</ul>`
+  `<ul>
+    <li>Пять
+    <li>Погулять
+  </ul>`
 
 > Рекомендуется:
 
-  `.example {`
-    `color: blue;`
-  `}`
+  `.example {
+    color: blue;
+  }`
 
 ### Регистр
 Всегда пишите в нижнем регистре.
@@ -91,16 +89,16 @@
 
 > Рекомендуется:
 
-  `{# TODO(Ivan Ivanov): Разобраться с центровкой #}`
-  `<center>Тест</center>`
+  `{# TODO(Ivan Ivanov): Разобраться с центровкой #}
+  <center>Тест</center>`
 
 > Рекомендуется:
 
-  `<!-- TODO: Убрать необязательные теги -->`
-  `<ul>`
-    `<li>Огурцы</li>`
-    `<li>Помидоры</li>`
-  `</ul>`
+  `<!-- TODO: Убрать необязательные теги -->
+  <ul>
+    <li>Огурцы</li>
+    <li>Помидоры</li>
+  </ul>`
 
 ## Правила оформления HTML
 ### Тип документа
@@ -111,19 +109,19 @@ HTML5 (HTML синтаксис) рекомендуется для всех html-
 ### Валидность HTML
 По возможности используйте валидный HTML код, кроме случаев, когда использование не позволяет достичь размера файла, необходимого для нужного уровня производительности. 
 
-Используйте такие инструменты как W3C HTML validator чтобы проверить валидность кода. 
+Используйте такие инструменты как [W3C HTML validator](http://validator.w3.org/nu/) чтобы проверить валидность кода. 
 
 > Не рекомендуется:
 
-  `<title>Проверка</title>`
-  `<article>Просто проверка`
+  `<title>Проверка</title>
+  <article>Просто проверка`
 
 > Рекомендуется:
 
-  `<!DOCTYPE html>`
-  `<meta charset="utf-8">`
-  `<title>Проверка</title>`
-  `<article>Просто проверка.</article>`
+  `<!DOCTYPE html>
+  <meta charset="utf-8">
+  <title>Проверка</title>
+  <article>Просто проверка.</article>`
 
 ## Семантика
 Используйте HTML так, как это было задумано. 
@@ -167,26 +165,26 @@ HTML5 (HTML синтаксис) рекомендуется для всех html-
  
 > Не рекомендуется:
 
-  `<!DOCTYPE html>`
-  `<title>HTML sucks</title>`
-  `<link rel="stylesheet" href="base.css" media="screen">`
-  `<link rel="stylesheet" href="grid.css" media="screen">`
-  `<link rel="stylesheet" href="print.css" media="print">`
-  `<h1 style="font-size: 1em;">HTML Отстой</h1>`
-  `<p>Я об этом и раньше где-то читал, но теперь точно все ясно:`
-    `<u>HTML - полная фигня!!1</u>`
-  `<center>Не могу поверить, что для того чтобы изменить оформление,`
-  `нужно каждый раз все переделывать заново. </center>`
+  `<!DOCTYPE html>
+  <title>HTML sucks</title>
+  <link rel="stylesheet" href="base.css" media="screen">
+  <link rel="stylesheet" href="grid.css" media="screen">
+  <link rel="stylesheet" href="print.css" media="print">
+  <h1 style="font-size: 1em;">HTML Отстой</h1>
+  <p>Я об этом и раньше где-то читал, но теперь точно все ясно:
+    <u>HTML - полная фигня!!1</u>
+  <center>Не могу поверить, что для того чтобы изменить оформление,
+  нужно каждый раз все переделывать заново.</center>`
 
 > Рекомендуется:
 
-  `<!DOCTYPE html>`
-  `<title>My first CSS-only redesign</title>`
-  `<link rel="stylesheet" href="default.css">`
-  `<h1>Мой новый CSS дизайн</h1>`
-  `<p>Я читал об этом и раньше, но наконец-то сделал сам:`
-    `Использую принцип разделения ответственности и не пихаю оформление в HTML`
-  `<p>Как круто!`
+  `<!DOCTYPE html>
+  <title>My first CSS-only redesign</title>
+  <link rel="stylesheet" href="default.css">
+  <h1>Мой новый CSS дизайн</h1>
+  <p>Я читал об этом и раньше, но наконец-то сделал сам:
+    Использую принцип разделения ответственности и не пихаю оформление в HTML
+  <p>Как круто!`
 ### Ссылки-мнемоники
 Не используйте ссылки-мнемоники. 
 
